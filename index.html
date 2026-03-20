@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raízes Vivas</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Raízes Vivas</div>
+  <ul class="nav-links">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#programas">O que fazemos</a></li>
+    <li><a href="#apoio">Apoiar</a></li>
+  </ul>
+</nav>
+
+<section class="heroi">
+  <div class="heroi-conteudo">
+    <h1>Cuidar da terra<br>é cuidar de <em>gente</em></h1>
+    <p>Uma organização que trabalha com comunidades rurais para recuperar solos, preservar sementes e garantir que o conhecimento ancestral continue vivo.</p>
+    <div class="heroi-acoes">
+      <a href="#apoio" class="btn-principal">Quero apoiar</a>
+      <a href="#sobre" class="link-simples">Saiba mais</a>
+    </div>
+  </div>
+
+  <div class="heroi-figura">
+    <svg class="figura-svg" viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M100 220 C100 220 30 160 30 90 C30 45 60 15 100 15 C140 15 170 45 170 90 C170 160 100 220 100 220Z" fill="#2e4a2e"/>
+      <line x1="100" y1="220" x2="100" y2="25" stroke="#2e4a2e" stroke-width="3"/>
+      <path d="M100 80 C75 65 55 60 35 65" stroke="#2e4a2e" stroke-width="2.5"/>
+      <path d="M100 115 C75 100 50 95 30 100" stroke="#2e4a2e" stroke-width="2.5"/>
+      <path d="M100 80 C125 65 145 60 165 65" stroke="#2e4a2e" stroke-width="2.5"/>
+      <path d="M100 115 C125 100 150 95 170 100" stroke="#2e4a2e" stroke-width="2.5"/>
+    </svg>
+  </div>
+</section>
+
+<div class="faixa-frase">
+  <div class="tracinho"></div>
+  <blockquote>"A terra não pertence a ninguém — ela nos pertence a todos, e a responsabilidade de cuidá-la também."</blockquote>
+</div>
+
+<section class="sobre" id="sobre">
+  <div class="sobre-foto">
+    <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="75" stroke="#2e4a2e" stroke-width="1.5"/>
+      <circle cx="100" cy="100" r="50" stroke="#2e4a2e" stroke-width="1"/>
+      <line x1="100" y1="25" x2="100" y2="175" stroke="#2e4a2e" stroke-width="1.5"/>
+      <line x1="25" y1="100" x2="175" y2="100" stroke="#2e4a2e" stroke-width="1.5"/>
+      <path d="M100 25 C130 60 130 140 100 175" stroke="#2e4a2e" stroke-width="1.5" fill="none"/>
+      <path d="M100 25 C70 60 70 140 100 175" stroke="#2e4a2e" stroke-width="1.5" fill="none"/>
+    </svg>
+    <span class="detalhe-foto">desde 2009</span>
+  </div>
+
+  <div class="sobre-texto">
+    <span class="rotulo">Quem somos</span>
+    <h2>Nascemos de uma conversa entre agricultores</h2>
+    <p>Em 2009, um grupo de agricultores e educadores no interior de Minas Gerais se reuniu para discutir uma questão simples: como garantir que as gerações futuras ainda soubessem plantar?</p>
+    <p>Quinze anos depois, a Raízes Vivas atua em diferentes regiões do país, conectando saberes tradicionais a práticas regenerativas. Não trabalhamos <em>para</em> as comunidades — trabalhamos <em>com</em> elas.</p>
+  </div>
+</section>
+
+<section class="programas" id="programas">
+  <div class="programas-cabecalho">
+    <span class="rotulo">O que fazemos</span>
+    <h2>Três frentes, uma missão</h2>
+  </div>
+
+  <div class="lista-programas">
+    <div class="programa-item">
+      <span class="programa-icone">🌱</span>
+      <h3>Solo vivo</h3>
+      <p>Formação em agricultura regenerativa para pequenos produtores, focada em restaurar o solo e aumentar a resiliência das colheitas.</p>
+    </div>
+    <div class="programa-item">
+      <span class="programa-icone">📖</span>
+      <h3>Sementes do saber</h3>
+      <p>Educação ambiental em escolas rurais, unindo ciência e conhecimento tradicional por meio de hortas pedagógicas nas próprias comunidades.</p>
+    </div>
+    <div class="programa-item">
+      <span class="programa-icone">💧</span>
+      <h3>Nascentes</h3>
+      <p>Recuperação e proteção de nascentes ameaçadas, com as próprias comunidades no centro do processo de monitoramento e cuidado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="apoio" id="apoio">
+  <div class="apoio-texto">
+    <span class="rotulo">Apoie</span>
+    <h2>Sua doação vai<br>direto ao campo</h2>
+    <p>Não temos intermediários. Cada contribuição é aplicada nos programas e nas comunidades — e publicamos relatórios anuais abertos para quem quiser ver.</p>
+  </div>
+
+  <div class="form-apoio">
+    <label>Valor mensal</label>
+    <div class="valores-rapidos">
+      <button class="val" onclick="escolher(this)">R$ 25</button>
+      <button class="val ativo" onclick="escolher(this)">R$ 50</button>
+      <button class="val" onclick="escolher(this)">R$ 100</button>
+      <button class="val" onclick="escolher(this)">Outro</button>
+    </div>
+
+    <label>Nome</label>
+    <input type="text" placeholder="Seu nome">
+
+    <label>E-mail</label>
+    <input type="email" placeholder="seu@email.com">
+
+    <button class="btn-enviar" onclick="alert('Obrigado! Entraremos em contato em breve 🌿')">Começar a apoiar</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-topo">
+    <div class="footer-marca">
+      <span class="logo-footer">Raízes Vivas</span>
+      <p>Cuidando da terra e das pessoas desde 2009.</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Organização</h4>
+        <ul>
+          <li><a href="#">Sobre nós</a></li>
+          <li><a href="#">Programas</a></li>
+          <li><a href="#">Relatórios</a></li>
+          <li><a href="#">Voluntariado</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="#">contato@raizesvivas.org</a></li>
+          <li><a href="#">Belo Horizonte, MG</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-rodape">
+    <p>© 2024 Raízes Vivas — CNPJ 12.345.678/0001-90</p>
+    <div class="redes">
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function escolher(el) {
+    document.querySelectorAll('.val').forEach(v => v.classList.remove('ativo'));
+    el.classList.add('ativo');
+  }
+</script>
+</body>
+</html>
